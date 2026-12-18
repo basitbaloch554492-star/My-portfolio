@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>ABDUL BASIT | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="aurora" aria-hidden="true">
+        <i></i><i></i><i></i>
+    </div>
+
+    <div class="glow" aria-hidden="true"></div>
+
+    <header>
+
+        <a href="#home" class="logo">ABDUL BASIT PORTFOLIO<b></b></a>
+
+            <nav class="desk" aria-label="Main">
+            <a href="#home" class="on">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="theme-toggle" id="themeToggle"
+        aria-label="Switch to light mode">
+    ☀️
+</button>
+
+        <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="menu" id="menu" aria-hidden="true">
+
+        <a href="#home" class="on">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="page active" id="home">
+
+            <div class="hero">
+
+                <div class="txt">
+
+                    <p class="hi">Hello, I'm</p>
+
+                    <h1 class="grad">ABDUL BASIT</h1>
+
+                    <p class="role">
+                        I am a <span id="type">WEB DEV</span><i class="caret"></i>
+                    </p>
+
+                    <p class="lead">
+                        "I am a passionate Front-End Web Developer who creates modern, responsive, and user-friendly websites for individuals and businesses."
+                    </p>
+
+                    <div class="actions">
+
+                        <a class="btn fill" href="#projects">View my work</a>
+
+                        <a class="btn" href="#contact">Hire me</a>
+
+                    </div>
+
+                </div>
+
+                <div class="avatar">
+                    <div class="ring"></div>
+                    <img src="images/me.png" alt="ABDUL BASIT">
+                </div>
+
+            </div>
+
+            <div class="marquee" aria-hidden="true">
+                <div>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="page active sec" id="about">
+
+            <div class="about">
+
+                <div class="avatar sm">
+                    <div class="ring"></div>
+                    <img src="images/my-name.jfif" alt="ABDUL BASIT">
+                </div>
+
+                <div>
+
+                    <h2 class="grad">About me</h2>
+
+                    <p>
+                        Hi! I'm a passionate Front-End Web Developer from Pakistan. I love creating modern, responsive, and user-friendly websites. I have learned HTML and CSS and am currently learning JavaScript to improve my web development skills. My goal is to become a Full-Stack Developer and build amazing websites that provide great user experiences.
+                    </p>
+
+                  
+
+                </div>
+
+            </div>
+
+            <a class="btn more" href="about.html">
+                Open full About page &rarr;
+            </a>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section class="page active sec" id="projects">
+
+            <h2 class="grad">My Projects</h2>
+
+            <p class="sub">Swipe or use the arrows.</p>
+
+            <div class="track" id="track" tabindex="0" aria-label="Projects slider"></div>
+
+            <div class="controls">
+
+                <div class="sdots" id="sdots"></div>
+
+                <div class="arrows">
+
+                    <button id="prev" aria-label="Previous">&larr;</button>
+
+                    <button id="next" aria-label="Next">&rarr;</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="page active sec" id="contact">
+
+            <div class="contact">
+
+                <div>
+
+                    <h2 class="grad">Let's work together</h2>
+
+                    <p class="sub">
+                        Send a message and I will reply soon.
+                    </p>
+
+
+                    <!-- CONTACT LINKS -->
+                    <div class="links">
+
+                        <!-- GMAIL -->
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=basitbaloch554492@gmail.com"
+                           target="_blank" rel="noopener">
+
+                            Gmail
+
+                            <span>basitbaloch554492@gmail.com</span>
+
+                        </a>
+
+
+                        <!-- WHATSAPP -->
+                        <a href="https://wa.me/923123771326"
+                           target="_blank" rel="noopener">
+
+                            WhatsApp
+
+                            <span>Chat with me &nearr;</span>
+
+                        </a>
+
+
+                        <!-- LINKEDIN -->
+                        <a href="https://www.linkedin.com/in/abdul-basit-22b90743a/"
+                           target="_blank" rel="noopener noreferrer">
+
+                            LinkedIn
+
+                            <span>Visit my profile &nearr;</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <form id="form">
+
+                    <input
+                        name="name"
+                        placeholder="Your name"
+                        required
+                        autocomplete="name"
+                        aria-label="Your name"
+                    >
+
+                    <input
+                        name="email"
+                        type="email"
+                        placeholder="Your email"
+                        required
+                        autocomplete="email"
+                        aria-label="Your email"
+                    >
+
+                    <textarea
+                        name="msg"
+                        placeholder="Your message"
+                        required
+                        aria-label="Your message"
+                    ></textarea>
+
+                    <button class="btn fill" type="submit">
+                        Send message
+                    </button>
+
+                </form>
+
+            </div>
+
+            <a class="btn more" href="contact.html">
+                Open full Contact page &rarr;
+            </a>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
